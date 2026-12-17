@@ -300,5 +300,24 @@ const wishlist = [
     recommended: false
   }
 ];
-
+const wishlistContainer = document.querySelector("#wishlist");
+for (const book of wishlist) {
+  const bookDetail = document.createElement("li");
+  bookDetail.textContent = book.title + " — " + book.author;
+  wishlistContainer.appendChild(bookDetail);
+}
+const fantasyBooks = wishlist.filter((book) => {
+  return book.genre === "Fantasy";
+});
+const genreHeading = document.createElement("h2");
+genreHeading.textContent = "Fantasy";
+wishlistContainer.appendChild(genreHeading);
+const fantasyList = document.createElement("ul");
+wishlistContainer.appendChild(fantasyList);
+for (const book of fantasyBooks) {
+const bookDetail = document.createElement("li");
+bookDetail.textContent = book.title + " — " + book.author;
+  fantasyList.appendChild(bookDetail);
+}
+console.log(fantasyBooks);
 console.log(wishlist[0]);
