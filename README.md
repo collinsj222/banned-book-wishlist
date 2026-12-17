@@ -11,7 +11,7 @@ I wanted a single place to organize the banned books I hope to read, rather than
 
 You need nothing installed.
 
-1. Open the live page: [LIVE PAGE ADDRESS TO BE ADDED]
+1. Open the live page: [https://collinsj222.github.io/banned-book-wishlist/]
 2. Browse the wishlist by genre or use the recommendation form to suggest a book. The list updates automatically when a recommendation is accepted.
 
 Or click "Code", then "Download ZIP", unzip the folder, and open `index.html` in your browser.
